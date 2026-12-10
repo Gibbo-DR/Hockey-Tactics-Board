@@ -6,7 +6,7 @@ from Marker_Class import Marker
 
 #find path
 path_to_file = os.path.dirname(os.path.abspath(__file__))
-path_to_base = os.path.dirname(os.path.dirname(os.path.dirname(path_to_file))) #twice to make up for extra file
+path_to_base = path_to_file
 
 path_to_bg = os.path.join(path_to_base, "Assets", "Images", "Hockey Pitch.png")
 print(path_to_base)
