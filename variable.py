@@ -58,7 +58,7 @@ class variables:
     
     menu_pane = None
 
-    path_to_file = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    path_to_file = os.path.dirname(os.path.abspath(__file__))
     path_to_db = os.path.join(path_to_file, 'Assets', 'DB', 'Assets.db')
 
     db = sqlite3.connect(path_to_db)
