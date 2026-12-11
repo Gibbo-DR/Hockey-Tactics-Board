@@ -1,4 +1,2 @@
 pygame
-json
-os
 sqlite3
